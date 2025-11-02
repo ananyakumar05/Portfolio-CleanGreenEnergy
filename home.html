@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Renewable Energy Design Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <nav aria-label="Primary navigation">
+    <h1 class="visually-hidden">Clean & Green Energy Portfolio</h1>
+    <ul role="menubar">
+      <li role="none"><a href="#home" role="menuitem" class="active" onclick="showSection(event, 'home')">Home</a></li>
+      <li role="none"><a href="#activity1" role="menuitem" onclick="showSection(event, 'activity1')">Activity 1</a></li>
+      <li role="none"><a href="#activity2" role="menuitem" onclick="showSection(event, 'activity2')">Activity 2</a></li>
+      <li role="none"><a href="#activity3" role="menuitem" onclick="showSection(event, 'activity3')">Activity 3</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="content-section active-section" aria-labelledby="home-title">
+      <div class="activity-card">
+        <h2 id="home-title">FT-IV Renewable Energy Design Portfolio  </h2>
+        <h3>By Ananya Kumar (RA2311003011025) | CSE Core | Section - Q1</h3>
+        <p>
+          This portfolio showcases three innovative renewable energy design projects developed as part of the “Clean and Green Energy” initiative. Each design focuses on practical, scalable, and sustainable energy solutions that can address the growing challenges of energy demand and climate change.
+        </p>
+        <p>
+          The projects explore renewable systems such as <strong>Solar Photovoltaic (PV)</strong>, <strong>Solar-Powered Irrigation</strong>, and <strong>Biogas Generation</strong>. Each section includes a detailed block diagram, performance estimation, environmental benefits, and cost analysis.
+        </p>
+        <p>
+          The goal is to highlight how renewable technologies can transform daily life — from providing clean electricity to homes, enabling sustainable agriculture, and promoting circular economy in rural areas. Through this work, I aim to contribute towards India’s vision of achieving <strong>Net Zero Emissions by 2070</strong>.
+        </p>
+        <p>
+          Please use the navigation bar above to explore each activity. Each system design demonstrates the real-world potential of clean energy integration and its positive impact on both people and the planet.
+        </p>
+      </div>
+
+      <div class="home-collage">
+        <img src="images/4.jpg" alt="Solar energy needs coverage chart">
+        <img src="images/9.jpg" alt="Irrigation fuel cost savings chart">
+        <img src="images/6.jpg" alt="Biogas circular economy diagram">
+      </div>
+    </section>
+
+    <!-- Activity 1 -->
+    <section id="activity1" class="content-section" tabindex="0" aria-labelledby="activity1-title" role="region">
+      <div class="activity-card solar">
+        <h2 id="activity1-title">Activity 1: Rooftop Solar PV System (5 kW)</h2>
+        <img src="images/1.png" alt="Block diagram illustrating a 5 kW rooftop solar PV system" />
+
+        <p>
+          The <strong>5 kW rooftop solar photovoltaic (PV) system</strong> is designed to meet the electricity needs of a medium-sized residential building or a small commercial establishment. It harnesses sunlight and converts it into usable AC electricity, drastically reducing dependence on conventional grid power.
+        </p>
+
+        <h3>System Components:</h3>
+        <ul>
+          <li><strong>Solar PV Panels:</strong> 10–12 panels rated at 400–500 W each, converting sunlight into DC electricity.</li>
+          <li><strong>Solar Inverter:</strong> Converts DC to AC power, synchronizing it with the grid.</li>
+          <li><strong>Battery Bank (optional):</strong> Stores excess energy for use during night or power cuts.</li>
+          <li><strong>Net Meter:</strong> Records bidirectional energy flow to calculate energy exported/imported from the grid.</li>
+          <li><strong>Mounting Structure & Cabling:</strong> Provides optimal tilt and ensures efficient wiring and safety.</li>
+        </ul>
+
+        <h3>Technical Overview:</h3>
+        <p>
+          On average, this system generates <strong>20–25 kWh/day</strong>, equivalent to powering all lighting, fans, televisions, and small appliances in a 3–4 BHK house. Over a year, the total generation reaches about <strong>7,000–8,000 kWh</strong>.
+        </p>
+        <p>
+          Assuming a carbon emission factor of 0.82 kg CO₂/kWh (India average), this setup offsets nearly <strong>5.5–6.0 tons of CO₂ annually</strong>. With government subsidies and falling solar prices, the installation cost (~₹2.5–3 lakh) can be recovered in just 4–5 years.
+        </p>
+
+        <h3>Advantages:</h3>
+        <ul>
+          <li>Reduces dependency on fossil fuels and grid electricity.</li>
+          <li>Minimal maintenance and silent operation.</li>
+          <li>Enhances energy independence for households.</li>
+          <li>Eligible for government incentives under MNRE rooftop schemes.</li>
+        </ul>
+
+        <h3>Real-World Application:</h3>
+        <p>
+          Rooftop solar systems like this are now being widely deployed across Indian cities, particularly under the PM-Surya Ghar Muft Bijli Yojana (2024). Adopting such systems at a national scale can significantly reduce electricity costs, promote green jobs, and strengthen energy security.
+        </p>
+      </div>
+    </section>
+
+    <!-- Activity 2 -->
+    <section id="activity2" class="content-section" tabindex="0" aria-labelledby="activity2-title" role="region">
+      <div class="activity-card irrigation">
+        <h2 id="activity2-title">Activity 2: Solar-Powered Irrigation Pump</h2>
+        <img src="images/2.png" alt="Block diagram of solar-powered irrigation pumping system" />
+
+        <p>
+          The <strong>solar-powered irrigation system</strong> is a sustainable alternative to diesel-powered pumps used in agriculture. It uses solar energy to run water pumps, ensuring uninterrupted irrigation without fuel costs or pollution. This system supports both small and medium-scale farmers in remote areas with limited electricity access.
+        </p>
+
+        <h3>System Components:</h3>
+        <ul>
+          <li><strong>Solar PV Array:</strong> Converts sunlight into DC power (typically 2–3 kW capacity for a 2 HP pump).</li>
+          <li><strong>DC/AC Pump Controller:</strong> Regulates the power supply and controls pump operation.</li>
+          <li><strong>Submersible Pump:</strong> Extracts groundwater or supplies water from wells and tanks.</li>
+          <li><strong>Soil Moisture Sensors:</strong> Automate irrigation based on real-time soil water content.</li>
+          <li><strong>Storage Tank & Piping System:</strong> Distributes water uniformly across the farm.</li>
+        </ul>
+
+        <h3>Performance:</h3>
+        <p>
+          This setup can pump approximately <strong>5,000–6,000 liters/hour</strong>, sufficient to irrigate up to <strong>2 acres of farmland</strong>. Energy produced is used instantly during the day, eliminating storage losses. The automated sensors reduce water wastage by 25–30%, promoting resource efficiency.
+        </p>
+        <p>
+          A farmer switching from diesel to solar can save around <strong>₹2,500–₹3,000 monthly</strong> and reduce carbon emissions by <strong>0.5–1 ton per year</strong>. The system lifespan exceeds 20 years with minimal maintenance requirements.
+        </p>
+
+        <h3>Advantages:</h3>
+        <ul>
+          <li>Completely eliminates recurring fuel costs.</li>
+          <li>Promotes sustainable and precision agriculture.</li>
+          <li>Operates autonomously with minimal human intervention.</li>
+          <li>Improves water use efficiency and crop yield.</li>
+        </ul>
+
+        <h3>Societal Impact:</h3>
+        <p>
+          Widespread use of solar pumps can revolutionize rural livelihoods by improving agricultural productivity and resilience against power shortages. It aligns with India’s “Kisan Urja Suraksha Evam Utthaan Mahabhiyan (KUSUM)” scheme, which encourages decentralized solar energy generation for farmers.
+        </p>
+      </div>
+    </section>
+
+    <!-- Activity 3 -->
+    <section id="activity3" class="content-section" tabindex="0" aria-labelledby="activity3-title" role="region">
+      <div class="activity-card biogas">
+        <h2 id="activity3-title">Activity 3: Biogas System for Dairy Farm (100 Cattle)</h2>
+        <img src="images/3.png" alt="Block diagram of biomass-based biogas generation system" />
+
+        <p>
+          The <strong>biogas system</strong> is a waste-to-energy solution that converts cattle dung into usable biogas through anaerobic digestion. Designed for a dairy farm with 100 cattle, it efficiently manages organic waste while generating renewable energy for daily operations.
+        </p>
+
+        <h3>System Components:</h3>
+        <ul>
+          <li><strong>Inlet Tank:</strong> Collects and mixes dung with water to form slurry.</li>
+          <li><strong>Digester Tank:</strong> An airtight chamber where anaerobic bacteria break down the organic matter.</li>
+          <li><strong>Gas Storage Dome:</strong> Captures methane-rich biogas produced during digestion.</li>
+          <li><strong>Outlet Tank:</strong> Stores digested slurry (bio-sludge) which is later used as fertilizer.</li>
+          <li><strong>Biogas Generator:</strong> Converts biogas into electricity for lighting or small equipment.</li>
+        </ul>
+
+        <h3>Performance & Benefits:</h3>
+        <p>
+          A 100-cattle unit generates about <strong>2–2.5 tons of dung daily</strong>, yielding <strong>25–30 m³ of biogas</strong>. This energy can produce around <strong>5–6 kWh of electricity</strong> or fuel multiple household stoves. The digestate serves as a high-quality organic fertilizer for 2–3 acres of farmland annually.
+        </p>
+        <p>
+          This model leads to annual savings of <strong>₹10,000–₹15,000</strong>, reduces methane emissions, and prevents groundwater contamination from open waste disposal. It also provides energy security for rural dairy cooperatives and encourages circular economy principles.
+        </p>
+
+        <h3>Advantages:</h3>
+        <ul>
+          <li>Transforms farm waste into renewable fuel and fertilizer.</li>
+          <li>Reduces dependency on LPG and chemical fertilizers.</li>
+          <li>Minimizes methane release and greenhouse gas emissions.</li>
+          <li>Promotes sustainable waste management and clean rural living.</li>
+        </ul>
+
+        <h3>Future Scope:</h3>
+        <p>
+          Large-scale implementation of such biogas plants can revolutionize rural energy ecosystems. When combined with solar power, hybrid renewable systems can make farms fully self-sufficient — creating a model for green, low-carbon rural economies.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Banner -->
+  <footer>
+    <p>
+      © 2025 Ananya Kumar | (RA2311003011025) | CSE Core | Section - Q1 
+      Clean And Green Energy Portfolio 
+    </p>
+  </footer>
+
+  <script>
+    function showSection(event, id) {
+      event.preventDefault();
+      const sections = document.querySelectorAll('.content-section');
+      const navLinks = document.querySelectorAll('nav a');
+
+      sections.forEach(section => section.classList.remove('active-section'));
+      navLinks.forEach(link => link.classList.remove('active'));
+
+      document.getElementById(id).classList.add('active-section');
+      event.currentTarget.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
